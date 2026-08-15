@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <script src="script.js" defer></script>
+    <title>Lista de tarefas</title>
+</head>
+
+<body>
+    <main class="app-container">
+        <label for="modo" class="modo">
+            <input type="checkbox" name="modo" id="modo">
+            <span class="botao"></span>
+        </label>
+        <header class="app-header">
+            <div>
+                <h1>lista de tarefas</h1>
+                <p id="current-date" class="bold">sábado,13 junho de 2026</p>
+            </div>
+            <span class="counter" id="task-counter">1</span>
+        </header>
+        <form id="todo-form" class="todo-form">
+            <input type="text" id="todo-input" placeholder="adicione uma tarefa..." required autocomplete="off">
+            <button type="submit" aria-label="adcionar tarefa">
+                <i class="ph ph-plus"></i>
+            </button>
+        </form>
+        <ul id="todo-list" class="todo-list">
+
+
+    </main>
+</body>
+
+</html>

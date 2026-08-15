@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./img/bekky-bekks-AL5i1Gp8I_U-unsplash.jpg);
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+body.light {
+    background-image: url(./img/ehteshamul-haque-adit-MG2RZqypQHY-unsplash.jpg);
+}
+
+.app-container {
+    background-color: #0b4771;
+    border: solid 4px rgb(0, 0, 0);
+    width: 300px;
+    height: 700px;
+    min-height: 580px;
+    border-radius: 28px;
+    padding: 35px 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    color: #ffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.app-header h1 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.app-header p {
+    font-size: 0.85rem;
+    color: #8fb4ff;
+    margin-top: 4px;
+}
+
+.counter {
+    background-color: #0b3285;
+    color: #3882f6;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.todo-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    width: 100%;
+}
+
+#todo-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 0.95rem;
+    width: 75%;
+    padding: 12px 4px;
+}
+
+.todo-form button {
+    background-color: #387bf6;
+
+    border: none;
+    color: #ffffff;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    line-height: 0;
+    font: 1.1rem;
+    font-size: 1.1rem;
+}
+
+.todo-form button:hover {
+    background-color: #528eff;
+}
+
+.todo-list {
+    list-style: none;
+    height: calc(720px -10rem);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 10px;
+    width: 100%;
+    overflow-y: scroll;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 4px 0;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.checkbox-icon {
+    font-size: 1.3rem;
+    color: #3e6fcf;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.checkbox-icon:checked {
+    background-color: #00e676;
+    border-color: #00e576;
+}
+
+.task-text {
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: #5b88e2;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.delete-btn:hover {
+    color: #000000;
+}
+
+.todo-item.completed .task-text {
+    text-decoration: line-through;
+    color: #507bc9;
+}
+
+.todo-item.completed .checkbox-icon i {
+    color: #00e676;
+}
+
+.modo {
+    align-self: flex-start;
+    margin-bottom: 30px;
+    display: inline-block;
+    position: relative;
+    width: 50px;
+    height: 26px;
+    cursor: pointer;
+}
+
+.modo input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.botao {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #0b3285;
+    border-radius: 34px;
+    transition: 0.4s;
+}
+
+.botao::before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+input:checked+.botao {
+    background-color: #70bce0;
+}
+
+input:checked+.botao:before {
+    transform: translateX(24px);
+}
+
+/* Transições e inversão de cores para o modo claro */
+body,
+.app-container,
+#todo-input,
+.counter,
+#current-date,
+.task-text {
+    transition: background-color 0.4s, color 0.4s;
+}
+
+body.light {
+    background-color: #f0f4f8;
+}
+
+body.light .app-container {
+    background-color: #ffffff;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+body.light .app-header h1,
+body.light .task-text {
+    color: #1a4cb0;
+}
+
+body.light #current-date {
+    color: #5d88e2;
+}
+
+body.light #todo-input {
+    color: #1a4cb0;
+}
+
+body.light #todo-input::placeholder {
+    color: #a0b2d6;
+}
+
+body.light .counter {
+    background-color: #e2ecf8;
+    color: #1a4cb0;
+}
